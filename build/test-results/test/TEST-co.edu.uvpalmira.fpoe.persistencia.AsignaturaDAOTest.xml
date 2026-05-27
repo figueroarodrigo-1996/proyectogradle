@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="co.edu.uvpalmira.fpoe.persistencia.AsignaturaDAOTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-20T22:45:49" hostname="fedora" time="14.796">
+  <properties/>
+  <testcase name="testBuscarPorCodigo" classname="co.edu.uvpalmira.fpoe.persistencia.AsignaturaDAOTest" time="14.796"/>
+  <system-out><![CDATA[[EL Info]: 2026.05.20 17:45:55.575--ServerSession(1195834252)--EclipseLink, version: Eclipse Persistence Services - 4.0.9-RC1.v202512220739-061974965b9a70b72fdcb96dae36a4d6ef5df9ce
+insertar
+1
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
